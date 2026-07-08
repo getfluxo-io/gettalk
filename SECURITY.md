@@ -4,7 +4,7 @@
 
 Não abra Issue, pull request ou Discussion pública para vulnerabilidades, credenciais expostas, bypass de tenant isolation, fraude, dados pessoais ou instruções de exploração.
 
-Envie o reporte para `security@getfluxo.io` com:
+Envie o reporte para `security@mavula.io` com:
 
 - componente ou repositório afetado;
 - descrição e impacto potencial;
@@ -18,7 +18,7 @@ Remova dados reais de clientes e instituições. Use exemplos sintéticos e não
 
 ## Processo
 
-A getfluxo.io irá:
+A MAVULA irá:
 
 1. confirmar receção quando o canal estiver operacional;
 2. avaliar severidade, alcance e exposição;
@@ -35,7 +35,7 @@ Não divulgue detalhes antes de existir correção, mitigação ou autorização
 
 ## Âmbito
 
-Esta política cobre repositórios, serviços, APIs e infraestrutura controlados pela getfluxo.io. Sistemas de terceiros devem seguir o programa de segurança do respetivo fornecedor, salvo quando a integração da getfluxo.io for a causa provável.
+Esta política cobre repositórios, serviços, APIs e infraestrutura controlados pela mavula.io. Sistemas de terceiros devem seguir o programa de segurança do respetivo fornecedor, salvo quando a integração da MAVULA for a causa provável.
 
 ## Fora de âmbito
 

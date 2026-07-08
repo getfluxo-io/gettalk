@@ -17,12 +17,12 @@ Use [General](https://github.com/orgs/getfluxo-io/discussions/categories/general
 
 Instituições e parceiros com acordo comercial devem usar os canais definidos no respetivo contrato. Informação de cliente, transações, contas e ambientes nunca deve ser publicada em Discussions.
 
-Contacto geral: `support@getfluxo.io`.
+Contacto geral: `support@mavula.io`.
 
 ## Segurança e conduta
 
-- Vulnerabilidades: `security@getfluxo.io` e [SECURITY.md](SECURITY.md).
-- Conduta, legal ou privacidade: `legal@getfluxo.io`.
+- Vulnerabilidades: `security@mavula.io` e [SECURITY.md](SECURITY.md).
+- Conduta, legal ou privacidade: `legal@mavula.io`.
 
 ## O que incluir
 

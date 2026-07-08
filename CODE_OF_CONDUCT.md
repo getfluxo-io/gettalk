@@ -1,8 +1,8 @@
-# Código de Conduta da comunidade getfluxo.io
+# Código de Conduta da comunidade MAVULA
 
 ## Compromisso
 
-A getfluxo.io compromete-se a manter um espaço profissional, respeitoso e seguro para discussão técnica, produto e governança, independentemente de experiência, função, origem, identidade, capacidade, religião ou opinião.
+A MAVULA compromete-se a manter um espaço profissional, respeitoso e seguro para discussão técnica, produto e governança, independentemente de experiência, função, origem, identidade, capacidade, religião ou opinião.
 
 ## Comportamento esperado
 
@@ -38,9 +38,9 @@ As medidas consideram gravidade, recorrência, impacto e disposição para corri
 
 ## Reporte
 
-Comportamento inadequado pode ser reportado de forma confidencial para `legal@getfluxo.io`. Inclua links, contexto e evidências suficientes. Não publique dados pessoais adicionais.
+Comportamento inadequado pode ser reportado de forma confidencial para `legal@mavula.io`. Inclua links, contexto e evidências suficientes. Não publique dados pessoais adicionais.
 
-Vulnerabilidades técnicas devem ser enviadas para `security@getfluxo.io` segundo [SECURITY.md](SECURITY.md).
+Vulnerabilidades técnicas devem ser enviadas para `security@mavula.io` segundo [SECURITY.md](SECURITY.md).
 
 ## Responsabilidade
 

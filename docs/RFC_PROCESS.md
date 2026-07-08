@@ -1,6 +1,6 @@
 # Processo de RFC
 
-RFCs registam propostas que alteram arquitetura, contratos, produto, segurança, compatibilidade ou governança da getfluxo.io.
+RFCs registam propostas que alteram arquitetura, contratos, produto, segurança, compatibilidade ou governança da MAVULA.
 
 ## Quando usar
 
