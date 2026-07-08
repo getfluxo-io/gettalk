@@ -3,10 +3,10 @@
 **Governança, RFCs, segurança, contribuições e decisões transversais da MAVULA.**
 
 Este repositório é a fonte canónica de políticas para a organização MAVULA. As
-[Discussions da organização](https://github.com/orgs/getfluxo-io/discussions)
+[Discussions da organização](https://github.com/orgs/mavulahq/discussions)
 são o espaço público para arquitetura, produto, segurança, contribuições,
 conduta, filosofia e outros assuntos transversais enquanto o slug da
-organização aguarda rename administrativo para `mavula-io`.
+organização aguarda rename administrativo para `mavulahq`.
 
 MAVULA é infraestrutura para a próxima geração de finanças.
 

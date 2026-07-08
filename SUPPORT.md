@@ -4,14 +4,14 @@ Use o canal adequado para receber uma resposta útil e proteger informação sen
 
 ## Discussões públicas
 
-Use [Q&A](https://github.com/orgs/getfluxo-io/discussions/categories/q-a) para:
+Use [Q&A](https://github.com/orgs/mavulahq/discussions/categories/q-a) para:
 
 - dúvidas sobre arquitetura e documentação pública;
 - esclarecimento de políticas;
 - perguntas sobre RFCs e decisões;
 - orientação geral que possa beneficiar a comunidade.
 
-Use [General](https://github.com/orgs/getfluxo-io/discussions/categories/general) para conversas abertas que não possuam uma resposta única.
+Use [General](https://github.com/orgs/mavulahq/discussions/categories/general) para conversas abertas que não possuam uma resposta única.
 
 ## Suporte institucional
 
