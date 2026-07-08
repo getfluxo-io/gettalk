@@ -4,25 +4,25 @@ Use o canal adequado para receber uma resposta útil e proteger informação sen
 
 ## Discussões públicas
 
-Use [Q&A](https://github.com/orgs/getfluxo-io/discussions/categories/q-a) para:
+Use [Q&A](https://github.com/orgs/mavulahq/discussions/categories/q-a) para:
 
 - dúvidas sobre arquitetura e documentação pública;
 - esclarecimento de políticas;
 - perguntas sobre RFCs e decisões;
 - orientação geral que possa beneficiar a comunidade.
 
-Use [General](https://github.com/orgs/getfluxo-io/discussions/categories/general) para conversas abertas que não possuam uma resposta única.
+Use [General](https://github.com/orgs/mavulahq/discussions/categories/general) para conversas abertas que não possuam uma resposta única.
 
 ## Suporte institucional
 
 Instituições e parceiros com acordo comercial devem usar os canais definidos no respetivo contrato. Informação de cliente, transações, contas e ambientes nunca deve ser publicada em Discussions.
 
-Contacto geral: `support@getfluxo.io`.
+Contacto geral: `support@mavula.io`.
 
 ## Segurança e conduta
 
-- Vulnerabilidades: `security@getfluxo.io` e [SECURITY.md](SECURITY.md).
-- Conduta, legal ou privacidade: `legal@getfluxo.io`.
+- Vulnerabilidades: `security@mavula.io` e [SECURITY.md](SECURITY.md).
+- Conduta, legal ou privacidade: `legal@mavula.io`.
 
 ## O que incluir
 

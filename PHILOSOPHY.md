@@ -1,8 +1,8 @@
-# Filosofia da getfluxo.io
+# Filosofia da MAVULA
 
-## Fluxo existe para infraestrutura financeira útil
+## MAVULA existe para infraestrutura financeira útil
 
-Fluxo by getfluxo.io é uma plataforma Banking as a Service (BaaS) construída em Moçambique. A tecnologia deve permitir que instituições lancem e operem produtos financeiros sob a sua própria marca, mantendo responsabilidade institucional e relações com os seus clientes.
+MAVULA é uma plataforma Banking as a Service (BaaS) construída em Moçambique. A tecnologia deve permitir que instituições lancem e operem produtos financeiros sob a sua própria marca, mantendo responsabilidade institucional e relações com os seus clientes.
 
 ## Princípios
 
@@ -20,7 +20,7 @@ Produtos, regras, taxas, workflows e canais devem evoluir por contratos configur
 
 ### Autonomia institucional
 
-Fluxo fornece infraestrutura; cada instituição mantém a sua marca, operação, autorizações regulatórias e relação com clientes, conforme contratos aplicáveis.
+MAVULA fornece infraestrutura; cada instituição mantém a sua marca, operação, autorizações regulatórias e relação com clientes, conforme contratos aplicáveis.
 
 ### Limites explícitos
 
@@ -40,7 +40,7 @@ RFCs devem expor problema, alternativas, trade-offs, migração e critérios de 
 
 ### Discussão aberta, informação protegida
 
-Ideias e decisões podem ser públicas. Código proprietário, vulnerabilidades, dados pessoais, credenciais e informação institucional confidencial permanecem protegidos.
+Ideias e decisões podem ser públicas. Código open core, vulnerabilidades, dados pessoais, credenciais e informação institucional confidencial permanecem protegidos.
 
 ## O que evitamos
 
