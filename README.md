@@ -25,12 +25,12 @@ MAVULA uses technical repository names for implementation modules:
 
 | Repository | Purpose |
 | --- | --- |
-| `finance-platform` | Main engineering workspace and cross-module contracts. |
-| `ledger-core` | Financial source of truth for products, accounts, ledger and lending. |
-| `workbench` | Durable worker runtime, queues, schedules, status and metrics. |
-| `settlements` | Payment process state, webhook dedupe and reconciliation foundation. |
-| `operations` | Docker, Kubernetes, Terraform, monitoring and deployment tooling. |
-| `governance` | Organization policy, RFCs, security and contribution process. |
+| [`finance-platform`](https://github.com/mavulahq/finance-platform) | Main engineering workspace and cross-module contracts. |
+| [`ledger-core`](https://github.com/mavulahq/ledger-core) | Financial source of truth for products, accounts, ledger and lending. |
+| [`workbench`](https://github.com/mavulahq/workbench) | Durable worker runtime, queues, schedules, status and metrics. |
+| [`settlements`](https://github.com/mavulahq/settlements) | Payment process state, webhook dedupe and reconciliation foundation. |
+| [`operations`](https://github.com/mavulahq/operations) | Docker, Kubernetes, Terraform, monitoring and deployment tooling. |
+| [`governance`](https://github.com/mavulahq/governance) | Organization policy, RFCs, security and contribution process. |
 
 ## Licensing And Brand
 
